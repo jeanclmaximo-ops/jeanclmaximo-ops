@@ -141,7 +141,7 @@ Tópicos:
 
 - Tecnologia em Logística.
 - Análise e Desenvolvimento de Sistemas.
-- Lean Six Sigma Yellow Belt.
+- Lean Six Sigma Green  Belt.
 - Desenvolvimento contínuo em SQL, Power BI e Python.
 - Estudos em estatística aplicada e análise de dados.
 - Desenvolvimento de competências em Cloud e Engenharia de Analytics.
